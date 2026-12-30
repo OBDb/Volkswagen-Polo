@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2210A5
+test_cases:
+- expected_values:
+    POLO_INJ_SPD_INJ_1: 0
+  response: 7E8056210A50000

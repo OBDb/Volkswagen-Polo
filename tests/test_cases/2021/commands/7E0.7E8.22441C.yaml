@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22441C
+test_cases:
+- expected_values:
+    POLO_ENG_T_MANAGEMENT_ACTUATOR_STOP: 133
+  response: 7E80562441C0085

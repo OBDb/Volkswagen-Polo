@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222050
+test_cases:
+- expected_values:
+    POLO_GEN_LOAD_SIG: 0.02
+  response: '7E8056220500002'

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22295B
+test_cases:
+- expected_values:
+    POLO_ODO_ECU_INSTALLED_2: 85534
+  response: 7E80662295B014E1E

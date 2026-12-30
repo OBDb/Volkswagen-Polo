@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2210EA
+test_cases:
+- expected_values:
+    POLO_OPEN_CAM_SHFT_ANG: 154
+  response: 7E8056210EA0604
+- expected_values:
+    POLO_OPEN_CAM_SHFT_ANG: 154.3
+  response: 7E8056210EA0607

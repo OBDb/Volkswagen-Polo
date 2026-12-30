@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211BC
+test_cases:
+- expected_values:
+    POLO_PQ35_OIL_LVL: 5.388
+  response: 7E8056211BC0543
+- expected_values:
+    POLO_PQ35_OIL_LVL: 5.436
+  response: 7E8056211BC054F

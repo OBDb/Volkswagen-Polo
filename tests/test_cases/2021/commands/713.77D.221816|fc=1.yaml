@@ -1,0 +1,14 @@
+command_id: 713.77D.221816|fc=1
+test_cases:
+- expected_values:
+    POLO_AIR_GAB_VACUUM_SNS: 97
+    POLO_BRAKE_P_SNS: 42.25
+  response: |-
+    77D100C621816001081
+    77D21001DFFFF0061AA
+- expected_values:
+    POLO_AIR_GAB_VACUUM_SNS: 97
+    POLO_BRAKE_P_SNS: 42.5
+  response: |-
+    77D100C62181600109A
+    77D21001EFFFF0061AA

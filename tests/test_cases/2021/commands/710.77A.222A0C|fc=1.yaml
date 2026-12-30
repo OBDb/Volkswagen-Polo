@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     POLO_BAT_SOC: 67
   response: 77A04622A0C43
+- expected_values:
+    POLO_BAT_SOC: 77
+  response: 77A04622A0C4D

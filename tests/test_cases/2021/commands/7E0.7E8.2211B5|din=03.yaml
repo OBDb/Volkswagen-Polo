@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2211B5|din=03
+test_cases:
+- expected_values:
+    POLO_ECT_RADIATOR_OUTLET: -68
+  response: 7E8056211B50803

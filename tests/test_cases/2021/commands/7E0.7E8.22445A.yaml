@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22445A
+test_cases:
+- expected_values:
+    POLO_CHG_AIR_COOLER_INLET_P_1_1: 197.8
+  response: 7E80562445A03DD

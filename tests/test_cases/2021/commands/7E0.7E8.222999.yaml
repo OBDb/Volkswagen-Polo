@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222999
+test_cases:
+- expected_values:
+    POLO_NUM_AUTOMATIC_ENG: 18930
+  response: 7E80562299949F2

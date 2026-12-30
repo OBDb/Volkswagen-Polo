@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221056|din=03
+test_cases:
+- expected_values:
+    POLO_AIR_P_CAC_DS: 0
+  response: '7E8056210560000'
