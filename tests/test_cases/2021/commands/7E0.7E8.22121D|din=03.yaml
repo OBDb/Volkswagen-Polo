@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22121D|din=03
+test_cases:
+- expected_values:
+    POLO_PRE_INJ_3_ACTIVATION_START: 0
+  response: 7E80562121D0000

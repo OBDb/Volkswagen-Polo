@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.224F97
+test_cases:
+- expected_values:
+    POLO_OIL_P_CTRL_VLV_ACTIVATION: 57
+  response: 7E805624F971644

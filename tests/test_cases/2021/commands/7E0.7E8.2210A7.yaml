@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2210A7
+test_cases:
+- expected_values:
+    POLO_OIL_T: -271
+  response: 7E8056210A70015

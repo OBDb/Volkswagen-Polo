@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.224E51
+test_cases:
+- expected_values:
+    POLO_OIL_LEVEL_TEST_1: 57.1
+  response: 7E805624E51164E

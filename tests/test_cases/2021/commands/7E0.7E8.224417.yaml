@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.224417
+test_cases:
+- expected_values:
+    POLO_THERMOSTAT_CMD: 100
+  response: 7E80562441726D6

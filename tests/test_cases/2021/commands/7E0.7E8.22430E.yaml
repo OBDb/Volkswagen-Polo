@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22430E
+test_cases:
+- expected_values:
+    POLO_NUM_INJECTIONS: 0
+  response: 7E80762430E00001124

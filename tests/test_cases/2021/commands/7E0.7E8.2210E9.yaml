@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2210E9
+test_cases:
+- expected_values:
+    POLO_MAX_FILLING_CORR: 0.18999
+  response: 7E8056210E918BD

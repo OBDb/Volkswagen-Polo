@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2210EB
+test_cases:
+- expected_values:
+    POLO_CRANK_ROT_ANG: 156.3
+  response: 7E8056210EB061B

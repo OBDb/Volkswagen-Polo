@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222935
+test_cases:
+- expected_values:
+    POLO_ECT_ENG_START: 92.7
+  response: 7E805622935039F

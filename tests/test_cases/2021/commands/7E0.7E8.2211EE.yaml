@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2211EE
+test_cases:
+- expected_values:
+    POLO_P_BEFORE_THROTTLE_ACT: 0
+  response: 7E8056211EE0000

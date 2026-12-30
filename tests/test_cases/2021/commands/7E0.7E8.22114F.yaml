@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22114F
+test_cases:
+- expected_values:
+    POLO_MISFIRES_C1: 0
+  response: 7E80762114F00000000

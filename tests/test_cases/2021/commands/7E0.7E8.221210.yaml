@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221210
+test_cases:
+- expected_values:
+    POLO_KNOCK_SENS_CYL_4: 0
+  response: '7E8056212100000'

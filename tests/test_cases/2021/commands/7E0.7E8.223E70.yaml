@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.223E70
+test_cases:
+- expected_values:
+    POLO_INT_MANIFOLD_P_RAW_7E0: 0.989
+  response: 7E805623E7003DD

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221136
+test_cases:
+- expected_values:
+    POLO_HEIGHT_CORR: 0.00201
+  response: |-
+    7E81010621136002100
+    7E82100001000000000
+    7E822000000AAAAAAAA

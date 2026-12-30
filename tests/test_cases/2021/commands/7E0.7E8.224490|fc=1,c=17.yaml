@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.224490|fc=1,c=17
+test_cases:
+- expected_values:
+    POLO_COOLANT_T_AT_ENGINE_OUTLET_CALCULATED_7E0: -185.4
+  response: 7E805624490036D

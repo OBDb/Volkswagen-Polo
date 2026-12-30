@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2211AD
+test_cases:
+- expected_values:
+    POLO_MAF_CMD: 230.3
+  response: 7E8056211AD08FF

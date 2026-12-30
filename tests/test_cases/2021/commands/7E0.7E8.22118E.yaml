@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22118E
+test_cases:
+- expected_values:
+    POLO_PQ35_CAMS_EDGE_POS_7: -32
+  response: 7E80562118E0000
