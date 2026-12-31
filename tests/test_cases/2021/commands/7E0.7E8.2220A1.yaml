@@ -1,5 +1,17 @@
 command_id: 7E0.7E8.2220A1
 test_cases:
 - expected_values:
+    POLO_PQ35_CALCULATED_OIL_T: -40
+  response: 7E8056220A100F7
+- expected_values:
+    POLO_PQ35_CALCULATED_OIL_T: -40
+  response: 7E8056220A100FF
+- expected_values:
+    POLO_PQ35_CALCULATED_OIL_T: -39
+  response: 7E8056220A10106
+- expected_values:
+    POLO_PQ35_CALCULATED_OIL_T: -39
+  response: 7E8056220A1011A
+- expected_values:
     POLO_PQ35_CALCULATED_OIL_T: -37
   response: 7E8056220A1035E
