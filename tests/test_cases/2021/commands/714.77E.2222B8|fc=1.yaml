@@ -1,0 +1,17 @@
+command_id: 714.77E.2222B8|fc=1
+test_cases:
+- expected_values:
+    POLO_ODO_MILEAGE_HR: 85874.706
+  response: 77E076222B8051E5812
+- expected_values:
+    POLO_ODO_MILEAGE_HR: 85879.562
+  response: 77E076222B8051E6B0A
+- expected_values:
+    POLO_ODO_MILEAGE_HR: 85888.76
+  response: 77E076222B8051E8EF8
+- expected_values:
+    POLO_ODO_MILEAGE_HR: 85916.629
+  response: 77E076222B8051EFBD5
+- expected_values:
+    POLO_ODO_MILEAGE_HR: 85917.999
+  response: 77E076222B8051F012F
