@@ -21,3 +21,9 @@ test_cases:
 - expected_values:
     POLO_VPWR: 14.87
   response: 7E80562F4423A16
+- expected_values:
+    POLO_VPWR: 15.003
+  response: 7E80562F4423A9B
+- expected_values:
+    POLO_VPWR: 15.026
+  response: 7E80562F4423AB2
